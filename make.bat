@@ -41,7 +41,16 @@ echo Setup complete.
 goto end
 
 :data
-echo [STUB] Data pipeline not implemented yet (scheduled for P1).
+echo Running full data processing pipeline from raw to processed...
+.venv\Scripts\python.exe pipeline\01_audit.py
+.venv\Scripts\python.exe pipeline\02_clean_chargers.py
+.venv\Scripts\python.exe pipeline\03_admin_boundaries.py
+.venv\Scripts\python.exe pipeline\04_vahan_stock.py
+.venv\Scripts\python.exe pipeline\05_population_nightlights.py
+.venv\Scripts\python.exe pipeline\06_corridors_traffic.py
+.venv\Scripts\python.exe pipeline\07_electricity_grid.py
+.venv\Scripts\python.exe pipeline\08_integrate_store.py
+echo Data pipeline complete.
 goto end
 
 :baseline

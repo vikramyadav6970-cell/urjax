@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-11-28T19:58:25.749041+00:00",
+  "git_commit": "318505df7ad9d6a405ce4946b53906a6d67b563a",
+  "params_hash": "9b39d40ee66a43f199004c4b9ba15ba528cf8deca6ab599cbc827843401e34b7",
+  "raw_inputs": {
+    "chargers_raw": "0c23bb942039f657cbf82084887de0c314830d826190fc7f37c7facdb1b44526",
+    "vahan_raw": "8024c6a8acccc15f835e9fd7d41c294ae41fd24f57e2b21c679a79555be4d726",
+    "traffic_raw": "6b9d4443b7f1f219934306f85f2ae773563ec16bd77240792c339d6d3cc2bfc4",
+    "boundaries_raw": "8bef6929fd65432e7dc775e7c44473e84efff064ebddbfd6b834e6291546db40",
+    "electricity_raw": "cbd5f5ed61726fda7b011ef22b1b6e57626114376cc9e2742ced33bd652da5f3"
+  },
+  "processed_outputs": {
+    "chargers": "f8c82bf6b3b967caca7530fe4c9e1c90b28f4bd9ee88193be6cd9e67cf33300d",
+    "districts": "af4cf9deccf3692bf41ca9788d1b9e37353a30cd649b071b025137ce31a7cd11",
+    "corridors_segments": "819d2de904dac3cb187e6f2e1de363187eba0ceb56a5c80511a055281477cc32",
+    "candidate_sites": "fc80703b970c53ddf72a3e647c5b361e00664a2b6e6330c81ea873362f5d76ca",
+    "duckdb_store": "08a15a037c2634c864574a3e6456f9714f1ec288a37039e02d32b7f4c01e5a34"
+  },
+  "tables": {
+    "chargers": 39641,
+    "districts": 735,
+    "corridors_segments": 3103,
+    "candidate_sites": 3866,
+    "toll_plazas": 866
+  }
+}

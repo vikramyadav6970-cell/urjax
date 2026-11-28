@@ -1,37 +1,38 @@
 # URJA-X — Engineering Progress Log
 
 ## Current Status
-- **Current Phase**: P0 (Bootstrap, Memory Architecture, Project Skeleton) — **COMPLETE**
-- **Next Phase**: P1 (Data Audit, Standardisation, Crosswalks, and Unified Geospatial Database)
-- **Gate Status**: P0 complete; awaiting M2 (District boundaries placement in `data/raw/EV-Boundaries/`) to begin P1 data integration.
+- **Current Phase**: P1 (Data Audit, Standardisation, Crosswalks, and Unified Geospatial Database) — **COMPLETE**
+- **Next Phase**: P2 (Baseline CAF Engine, District Adequacy Scores & Sensitivity Analysis)
+- **Gate Status**: P1 complete; all 13 automated tests passing. Ready to begin CAF Lens A, B, C baseline scoring.
 
 ---
 
-## Session Log: Phase P0 (28 Nov 2026)
+## Session Log: Phase P1 (29 Nov 2026)
 
 ### What Was Done
-1. **Workspace Inspection**: Audited directory contents. Identified all raw data folders (`Electricity-Data`, `EV-Charger`, `EV-NightLights`, `EV-Population`, `EV-Roads`, `EV-Vehicle`, `Trafic data`) and reference documents (`URJA-X_Final_Research_Report.pdf`, `MIH_PS_1_compressed (1).pdf`).
-2. **Directory & Data Architecture**: Created canonical directory tree (`docs/`, `data/raw/`, `data/interim/`, `data/processed/`, `data/exports/`, `pipeline/`, `engine/`, `api/`, `web/`, `tests/`, `config/`). Populated `data/raw/` with isolated raw datasets. Staged reference PDFs in `docs/reference/`.
-3. **Multi-Agent Memory System**: Authored `AGENTS.md` with 15 non-negotiable engineering rules. Added single-line pointers in `CLAUDE.md` and `GEMINI.md`.
-4. **Analytical Specification**: Seeded `docs/FRAMEWORK_SPEC.md` verbatim with Charging Adequacy Framework (CAF v1: Lens A, Lens B, Lens C).
-5. **Project Brief & Governance**: Authored `docs/CONTEXT.md` (<250 lines), `docs/ASSUMPTIONS.md` (initial parameter registry with online research citations), `config/params.yaml`, `docs/DECISIONS.md` (D01–D06), `docs/DATA_CATALOG.md`, `docs/KNOWN_ISSUES.md` (KI-001–KI-008), `docs/MANUAL_TASKS.md` (M1–M13), `docs/METHODOLOGY.md` skeleton, `docs/SCALABILITY_ROADMAP.md`, and `docs/AI_DISCLOSURE.md`.
-6. **Build & Test Infrastructure**: Created cross-platform `Makefile` and `make.bat` supporting all targets (`setup`, `data`, `baseline`, `forecast`, `siting`, `api`, `web`, `dev`, `test`, `export`). Created `.gitignore`, `.env.example`, `requirements.txt`, and `pyproject.toml`.
-7. **Engine Pure-Python Library**: Created pure-Python engine stubs and parameter loader (`engine/params.py`, `adequacy.py`, `access.py`, `peers.py`, `classify.py`, `forecast.py`, `requirement.py`, `sizing.py`, `siting/`).
-8. **Automated Verification**: Implemented automated smoke test suite in `tests/test_smoke.py`. Verified that `make setup` and `make test` pass cleanly.
-9. **Version Control**: Initialized git repository and created the initial commit.
+1. **Raw Data Ingestion & Audit**: Implemented `pipeline/01_audit.py` to audit all 7 raw data categories. Generated `data/interim/data_audit_summary.json` and populated `docs/DATA_CATALOG.md`.
+2. **Chargers Standardisation & Deduplication**: Implemented `pipeline/02_clean_chargers.py`. Reconciled 39,641 records (12,033 DC and 27,608 AC). Flagged 117 corrupt coordinates (`coords_valid = False`). Clustered multi-gun connectors into 26,073 unique physical stations (`dedup_group_id`) using 50m BallTree. Output `data/processed/chargers.parquet` and `chargers.geojson`.
+3. **Administrative Boundaries & Dissolution**: Ingested geoBoundaries India ADM2 (735 districts). Spatially joined 39,503 chargers to resolve states. Built dissolved state layer (`states_simplified.geojson`, 37 states) and `districts_simplified.geojson`. Generated `config/district_crosswalk.csv`.
+4. **VAHAN Fleet Registrations**: Implemented `pipeline/04_vahan_stock.py`. Verified 5,802,870 BOVs (2W: 45.75%, 3W: 49.45%, 4W: 4.25%, Bus: 0.19%, Other: 0.35%). Output `vahan_stock_monthly.parquet` (25,125 rows) and `vahan_cumulative_state.parquet`.
+5. **Gridded Demographics & Night Lights**: Downloaded official WorldPop 1km GeoTIFF (`ind_pd_2020_1km.tif`, 17.24 MB). Implemented `pipeline/05_population_nightlights.py` to compute geodesic area in EPSG:7755, zonal population density, urban/rural split (369 urban districts), and log-scaled night-time light radiance index. Output `district_indicators.parquet`.
+6. **Corridors & Toll Plazas**: Implemented `pipeline/06_corridors_traffic.py`. Loaded 866 IHMCL toll plazas with January 2026 traffic volumes (`toll_plazas.parquet`). Generated 3,103 5-km chainage segments across 6 major national corridors (`corridors_segments.parquet`, `corridors_simplified.geojson`).
+7. **Electricity Grid & Confidence Flagging**: Implemented `pipeline/07_electricity_grid.py`. Filtered 1.7M power features down to 6,169 verified substations and transformers (`substations_filtered.parquet`). Precomputed distance to nearest substation for chargers (mean: 15.12 km), toll plazas (mean: 27.65 km), and corridor segments (mean: 25.49 km). Added `grid_data_confidence` flag to prevent rural gate bias.
+8. **Analysis Store & Manifest**: Implemented `pipeline/08_integrate_store.py`. Created unified `districts.parquet` with downscaled EV stock (`is_ev_stock_estimated = True`) and compiled 3,866 candidate sites. Created `data/processed/urjax.duckdb` and cryptographic provenance `manifest.json`.
+9. **Build Automation & Automated Testing**: Updated `Makefile` and `make.bat` (`make data` rebuilds entire pipeline in ~30s). Added 6 rigorous tests in `tests/test_p1_data.py`. All 13 tests passed in 2.07s.
+10. **Deliverable Documentation**: Authored `docs/DATA_QUALITY_REPORT.md`, updated `docs/METHODOLOGY.md` Chapter 2, and updated `docs/KNOWN_ISSUES.md`.
 
 ---
 
 ## Open Problems & Blockers
-- **Missing Administrative Boundaries**: `data/raw/EV-Boundaries` does not yet exist. Human lead must download India ADM2 district polygons and place them in `data/raw/EV-Boundaries/` (Manual Task M2).
-- **Missing Fuel Outlets**: Existing sample contains only 3,000 points. Overpass query needed in P1 (Manual Task M4).
+- **Manual Task M1**: User to create private GitHub remote and push repository.
+- **Manual Task M3**: VAHAN RTO-level data (optional). If unprovided, district EVs continue using population-weighted downscaling.
+- **Manual Task M4**: Full OMC fuel station Overpass extraction (`pipeline/overpass_fuel.md`) for expanded brownfield candidates.
 
 ---
 
 ## HANDOFF
-- **Completed**: Phase P0 is fully complete. All directory structures, agent memory files, parameter configs, engine stubs, build targets, and smoke tests are validated.
-- **Next Step**: Phase P1 (Data Audit & Integration).
-- **Immediate Human Actions (Before P1 ends)**:
-  1. `M1`: Verify local repository, create a private GitHub/GitLab repo, and push daily.
-  2. `M2`: Download India ADM2 (district) GeoJSON/Shapefile into `data/raw/EV-Boundaries/district_boundaries.geojson`.
-  3. `M4`: Run Overpass extraction for retail fuel stations when P1 starts.
+- **Completed**: Phase P1 (Data Audit & Integration) is 100% complete.
+- **Rebuilt via**: `make data` (rebuilds entire repository from `data/raw/` cleanly).
+- **Verified via**: `make test` (13/13 tests passing in 2.07s).
+- **Status in docs/PROGRESS.md**: "P1 done; next P2".
+- **Next Phase**: P2 (Baseline CAF Engine, District Adequacy Scores & Sensitivity).

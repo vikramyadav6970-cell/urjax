@@ -39,6 +39,7 @@ spatial:
   r_urban_km: 3.0
   r_rural_km: 25.0
   urban_density_threshold: 400.0
+  dedup_distance_meters: 50.0
 
 corridors:
   segment_length_km: 5.0

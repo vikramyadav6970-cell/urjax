@@ -6,15 +6,15 @@ Tracking known defects, data inconsistencies, and report discrepancies. Every en
 
 ### KI-001: Substation Proximity Gate Violation in Round-1 Table 9.2
 - **Description**: The highway siting gate specifies a hard threshold of substation distance $\le 15$ km. However, in Table 9.2 of the Round-1 report, recommended sites 1–9 show substation distances ranging from 21 km to 40 km (reported mean: 20.79 km).
-- **Root Cause Hypothesis**: OSM power substation data may be incomplete in rural Rajasthan, or the siting algorithm did not strictly enforce the 15 km gate.
-- **Resolution Plan (P1/P4)**: Audit substation density, introduce a `grid_data_confidence` flag, and ensure the siting engine enforces or transparently explains substation proximity gates.
+- **Audit Finding in P1**: OSM power data contains 1.61M transmission towers, but only 265 mapped substations and 5,921 transformers. Rural highways routinely show 30–50 km distances to the nearest mapped substation because rural 33/11 kV distribution feeders are incomplete in OSM.
+- **Resolution Implemented (P1)**: Introduced a `grid_data_confidence` flag (`High` $\le 15$ km, `Moderate` 15–30 km, `Low` > 30 km). Sites with `Low` confidence are flagged for local DISCOM verification rather than being blindly rejected. Status: **RESOLVED (FLAGGED)**.
 
 ---
 
 ### KI-002: Spatial Granularity of VAHAN EV Registrations
 - **Description**: The downloaded VAHAN data records EV sales at the State $\times$ Vehicle Category $\times$ Month level. Direct empirical counts for India's 700+ districts do not exist in the raw bundle.
-- **Impact**: District-level EV fleet counts must be downscaled using transparent proxy models (population, night-time lights, economic indicators).
-- **Mitigation**: All district EV counts are labelled `is_estimated = True` in the database and tagged as "estimated" in the UI. Optional RTO data ingestion is tracked in Manual Task M3.
+- **Audit Finding in P1**: Verified 5,802,870 BOV registrations across 36 states/UTs from 2014 to May 2026.
+- **Resolution Implemented (P1)**: Downscaled state cumulative stock to 735 districts using WorldPop population shares, explicitly tagged with `is_ev_stock_estimated = True`. Optional empirical RTO ingestion tracked in Manual Task M3. Status: **RESOLVED (MODELLED)**.
 
 ---
 
@@ -51,4 +51,16 @@ Tracking known defects, data inconsistencies, and report discrepancies. Every en
 
 ### KI-008: Missing District Administrative Boundary Polygons
 - **Description**: `data/raw/` did not contain district boundary shapefiles or GeoJSONs.
-- **Mitigation**: Tracked as Manual Task M2. Human lead to place Census 2011 / Survey of India compliant ADM2 boundaries in `data/raw/EV-Boundaries/`.
+- **Resolution Implemented (P1)**: geoBoundaries India ADM2 (735 districts) ingested into `data/raw/EV-Boundaries/` and cleaned. 100% valid geometry, 37 dissolved states created. Status: **RESOLVED**.
+
+---
+
+### KI-009: Lat == Lon Copy-Paste Corruption in 117 Charger Records
+- **Description**: In `india_ev_charging_raw.csv`, 117 records have identical latitude and longitude values (e.g. `Lat 27.684776, Lon 27.684776` in Namsai, Arunachal Pradesh), placing chargers in the ocean.
+- **Resolution Implemented (P1)**: Scrubbed in `pipeline/02_clean_chargers.py` with `coords_valid = False`. 39,524 valid points retained in `chargers.geojson`. Status: **RESOLVED**.
+
+---
+
+### KI-010: Multi-Gun Duplication (18,337 Records Within 50 Meters)
+- **Description**: 18,337 charger entries (46% of raw records) sit within 50 meters of another entry, reflecting multiple connector guns or duplicate reporting across CPOs.
+- **Resolution Implemented (P1)**: Haversine BallTree clustering grouped points into 26,073 unique physical station locations (`dedup_group_id`), preserving individual gun capacities while enabling accurate station siting. Status: **RESOLVED**.

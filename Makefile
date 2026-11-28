@@ -27,8 +27,16 @@ setup:
 	@echo "Setup complete."
 
 data:
-	@echo "Running data pipeline..."
-	@echo "[STUB] Data pipeline not implemented yet (scheduled for P1)."
+	@echo "Running full data processing pipeline from raw to processed..."
+	$(PYTHON) pipeline/01_audit.py
+	$(PYTHON) pipeline/02_clean_chargers.py
+	$(PYTHON) pipeline/03_admin_boundaries.py
+	$(PYTHON) pipeline/04_vahan_stock.py
+	$(PYTHON) pipeline/05_population_nightlights.py
+	$(PYTHON) pipeline/06_corridors_traffic.py
+	$(PYTHON) pipeline/07_electricity_grid.py
+	$(PYTHON) pipeline/08_integrate_store.py
+	@echo "Data pipeline complete."
 
 baseline:
 	@echo "Computing CAF baseline..."

@@ -47,6 +47,6 @@
 | VAHAN EV Registrations | MoRTH VAHAN Dashboard | Public Government Data | Monthly historical EV adoption by state and vehicle category (2014–2026) |
 | Highway Network & Tolls | OpenStreetMap / IHMCL | ODbL / Open Data | National highway corridors, toll plaza traffic volumes (Jan 2026) |
 | Power Transmission & Substations | OpenStreetMap Power / CEA | ODbL / Public Records | 33 kV+ transmission lines, electrical substation locations for grid feasibility |
-| WorldPop Population | WorldPop / Univ of Southampton | CC-BY 4.0 | High-resolution 1 km population distribution for spatial access (Lens B) |
+| WorldPop Population | WorldPop / Univ of Southampton | CC-BY 4.0 | High-resolution 1 km population distribution (`ind_pd_2020_1km.tif`) for spatial access (Lens B) |
 | VIIRS Night-Time Lights | Earth Observation Group / NOAA | Public Domain | Nighttime radiance proxy for economic activity and peer grouping (Lens C) |
-| Administrative Boundaries | DataMeet / Survey of India / GADM | Open Data / CC-BY | ADM2 district polygons for national spatial aggregation |
+| Administrative Boundaries | geoBoundaries / Survey of India | Open Data / CC-BY 4.0 | ADM2 district polygons (735 districts) and dissolved state boundaries |

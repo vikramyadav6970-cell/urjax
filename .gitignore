@@ -45,6 +45,7 @@ EV-Population/
 EV-Roads/
 EV-Vehicle/
 Trafic data/
+geoBoundaries-IND-ADM2-all/
 *.pdf
 !docs/reference/*.pdf
 
@@ -56,6 +57,9 @@ Trafic data/
 *.hdf5
 *.nc
 *.parquet
+*.duckdb
+*.db
+*.sqlite
 !data/processed/.gitkeep
 
 # Environment and secrets

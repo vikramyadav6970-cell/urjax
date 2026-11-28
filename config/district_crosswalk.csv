@@ -1,0 +1,736 @@
+district_id,shape_name,district_name,state_name
+IND_0001,Ashoknagar,Ashoknagar,Madhya Pradesh
+IND_0002,Raisen,Raisen,Madhya Pradesh
+IND_0003,Chhindwara,Chhindwara,Madhya Pradesh
+IND_0004,Betul,Betul,Madhya Pradesh
+IND_0005,Hoshangabad,Hoshangabad,Madhya Pradesh
+IND_0006,Sehore,Sehore,Madhya Pradesh
+IND_0007,Jabalpur,Jabalpur,Madhya Pradesh
+IND_0008,Narsimhapur,Narsimhapur,Madhya Pradesh
+IND_0009,Panna,Panna,Madhya Pradesh
+IND_0010,Ujjain,Ujjain,Madhya Pradesh
+IND_0011,Rewa,Rewa,Madhya Pradesh
+IND_0012,Dindori,Dindori,Madhya Pradesh
+IND_0013,Balaghat,Balaghat,Madhya Pradesh
+IND_0014,Barwani,Barwani,Madhya Pradesh
+IND_0015,Satna,Satna,Madhya Pradesh
+IND_0016,Chhatarpur,Chhatarpur,Madhya Pradesh
+IND_0017,Indore,Indore,Madhya Pradesh
+IND_0018,Ratlam,Ratlam,Madhya Pradesh
+IND_0019,Harda,Harda,Madhya Pradesh
+IND_0020,Sagar,Sagar,Madhya Pradesh
+IND_0021,Neemuch,Neemuch,Madhya Pradesh
+IND_0022,Tikamgarh,Tikamgarh,Madhya Pradesh
+IND_0023,Guna,Guna,Madhya Pradesh
+IND_0024,Dewas,Dewas,Madhya Pradesh
+IND_0025,Mandsaur,Mandsaur,Madhya Pradesh
+IND_0026,Khargone (West Nimar),Khargone (West Nimar),Madhya Pradesh
+IND_0027,Sheopur,Sheopur,Madhya Pradesh
+IND_0028,Morena,Morena,Madhya Pradesh
+IND_0029,Bhind,Bhind,Madhya Pradesh
+IND_0030,Jhabua,Jhabua,Madhya Pradesh
+IND_0031,Seoni,Seoni,Madhya Pradesh
+IND_0032,Khandwa (East Nimar),Khandwa (East Nimar),Madhya Pradesh
+IND_0033,Umaria,Umaria,Madhya Pradesh
+IND_0034,Gwalior,Gwalior,Madhya Pradesh
+IND_0035,Damoh,Damoh,Madhya Pradesh
+IND_0036,Dhar,Dhar,Madhya Pradesh
+IND_0037,Katni,Katni,Madhya Pradesh
+IND_0038,Sidhi,Sidhi,Madhya Pradesh
+IND_0039,Alirajpur,Alirajpur,Madhya Pradesh
+IND_0040,Singrauli,Singrauli,Madhya Pradesh
+IND_0041,Bhopal,Bhopal,Madhya Pradesh
+IND_0042,Rajgarh,Rajgarh,Madhya Pradesh
+IND_0043,Mandla,Mandla,Madhya Pradesh
+IND_0044,Shajapur,Shajapur,Madhya Pradesh
+IND_0045,Shivpuri,Shivpuri,Madhya Pradesh
+IND_0046,Datia,Datia,Madhya Pradesh
+IND_0047,Burhanpur,Burhanpur,Madhya Pradesh
+IND_0048,Anuppur,Anuppur,Madhya Pradesh
+IND_0049,Shahdol,Shahdol,Madhya Pradesh
+IND_0050,Vidisha,Vidisha,Madhya Pradesh
+IND_0051,Una,Una,Himachal Pradesh
+IND_0052,Solan,Solan,Himachal Pradesh
+IND_0053,Sirmaur,Sirmaur,Himachal Pradesh
+IND_0054,Kinnaur,Kinnaur,Himachal Pradesh
+IND_0055,Kullu,Kullu,Himachal Pradesh
+IND_0056,Chamba,Chamba,Himachal Pradesh
+IND_0057,Shimla,Shimla,Himachal Pradesh
+IND_0058,Bilaspur,Bilaspur,Chhattisgarh
+IND_0059,Kangra,Kangra,Himachal Pradesh
+IND_0060,Lahul & Spiti,Lahul & Spiti,Himachal Pradesh
+IND_0061,Mandi,Mandi,Himachal Pradesh
+IND_0062,Hamirpur,Hamirpur,Uttar Pradesh
+IND_0063,DATA NOT AVAILABLE,DATA NOT AVAILABLE,Jammu & Kashmir
+IND_0064,Anantnag,Anantnag,Jammu & Kashmir
+IND_0065,Baramula,Baramula,Jammu & Kashmir
+IND_0066,Kulgam,Kulgam,Jammu & Kashmir
+IND_0067,Shupiyan,Shupiyan,Jammu & Kashmir
+IND_0068,Reasi,Reasi,Jammu & Kashmir
+IND_0069,Rajouri,Rajouri,Jammu & Kashmir
+IND_0070,Jammu,Jammu,Jammu & Kashmir
+IND_0071,Leh(Ladakh),Leh(Ladakh),Ladakh
+IND_0072,Srinagar,Srinagar,Jammu & Kashmir
+IND_0073,Doda,Doda,Jammu & Kashmir
+IND_0074,Pulwama,Pulwama,Jammu & Kashmir
+IND_0075,Ramban,Ramban,Jammu & Kashmir
+IND_0076,Ganderbal,Ganderbal,Jammu & Kashmir
+IND_0077,Udhampur,Udhampur,Jammu & Kashmir
+IND_0078,Badgam,Badgam,Jammu & Kashmir
+IND_0079,Punch,Punch,Jammu & Kashmir
+IND_0080,Kupwara,Kupwara,Jammu & Kashmir
+IND_0081,Samba,Samba,Jammu & Kashmir
+IND_0082,Bandipore,Bandipore,Jammu & Kashmir
+IND_0083,Kathua,Kathua,Jammu & Kashmir
+IND_0084,Kargil,Kargil,Ladakh
+IND_0085,Kishtwar,Kishtwar,Jammu & Kashmir
+IND_0086,Daman,Daman,UT OF D&NH AND D&D
+IND_0087,Diu,Diu,UT OF D&NH AND D&D
+IND_0088,Bhavnagar,Bhavnagar,Gujarat
+IND_0089,Ahmadabad,Ahmadabad,Gujarat
+IND_0090,Chhota Udaipur,Chhota Udaipur,Gujarat
+IND_0091,Batod,Batod,Gujarat
+IND_0092,Vadodara,Vadodara,Gujarat
+IND_0093,Aravali,Aravali,Gujarat
+IND_0094,Sabar Kantha,Sabar Kantha,Gujarat
+IND_0095,Banas Kantha,Banas Kantha,Gujarat
+IND_0096,Surendranagar,Surendranagar,Gujarat
+IND_0097,Anand,Anand,Gujarat
+IND_0098,Narmada,Narmada,Gujarat
+IND_0099,Amreli,Amreli,Gujarat
+IND_0100,Dohad,Dohad,Gujarat
+IND_0101,Rajkot,Rajkot,Gujarat
+IND_0102,Kachchh,Kachchh,Gujarat
+IND_0103,The Dangs,The Dangs,Maharashtra
+IND_0104,Mahesana,Mahesana,Gujarat
+IND_0105,Patan,Patan,Gujarat
+IND_0106,Bharuch,Bharuch,Gujarat
+IND_0107,Gir Somnath,Gir Somnath,Gujarat
+IND_0108,Junagadh,Junagadh,Gujarat
+IND_0109,Devbhumi Dwarka,Devbhumi Dwarka,Gujarat
+IND_0110,Navsari,Navsari,Gujarat
+IND_0111,Surat,Surat,Gujarat
+IND_0112,Jamnagar,Jamnagar,Gujarat
+IND_0113,Tapi,Tapi,Gujarat
+IND_0114,Porbandar,Porbandar,Gujarat
+IND_0115,Valsad,Valsad,Gujarat
+IND_0116,Gandhinagar,Gandhinagar,Gujarat
+IND_0117,Mahisagar,Mahisagar,Gujarat
+IND_0118,Morbi,Morbi,Gujarat
+IND_0119,Panch Mahals,Panch Mahals,Gujarat
+IND_0120,Kheda,Kheda,Gujarat
+IND_0121,Dadra & Nagar Haveli,Dadra & Nagar Haveli,Gujarat
+IND_0122,Prakasam,Prakasam,Andhra Pradesh
+IND_0123,Krishna,Krishna,Andhra Pradesh
+IND_0124,East Godavari,East Godavari,Andhra Pradesh
+IND_0125,Visakhapatnam,Visakhapatnam,Andhra Pradesh
+IND_0126,Sri Potti Sriramulu Nellore,Sri Potti Sriramulu Nellore,Andhra Pradesh
+IND_0127,Chittoor,Chittoor,Andhra Pradesh
+IND_0128,Srikakulam,Srikakulam,Andhra Pradesh
+IND_0129,Kurnool,Kurnool,Andhra Pradesh
+IND_0130,Guntur,Guntur,Andhra Pradesh
+IND_0131,Vizianagaram,Vizianagaram,Andhra Pradesh
+IND_0132,Anantapur,Anantapur,Andhra Pradesh
+IND_0133,West Godavari,West Godavari,Andhra Pradesh
+IND_0134,Kadapa(YSR),Kadapa(YSR),Andhra Pradesh
+IND_0135,Jamtara,Jamtara,Jharkhand
+IND_0136,Saraikela-Kharsawan,Saraikela-Kharsawan,Jharkhand
+IND_0137,Simdega,Simdega,Jharkhand
+IND_0138,Latehar,Latehar,Jharkhand
+IND_0139,Khunti,Khunti,Jharkhand
+IND_0140,Pashchimi Singhbhum,Pashchimi Singhbhum,Jharkhand
+IND_0141,Hazaribagh,Hazaribagh,Jharkhand
+IND_0142,Chatra,Chatra,Jharkhand
+IND_0143,Purbi Singhbhum,Purbi Singhbhum,Jharkhand
+IND_0144,Kodarma,Kodarma,Jharkhand
+IND_0145,Giridih,Giridih,Jharkhand
+IND_0146,Lohardaga,Lohardaga,Jharkhand
+IND_0147,Sahibganj,Sahibganj,Jharkhand
+IND_0148,Godda,Godda,Jharkhand
+IND_0149,Palamu,Palamu,Jharkhand
+IND_0150,Dhanbad,Dhanbad,Jharkhand
+IND_0151,Dumka,Dumka,Jharkhand
+IND_0152,Bokaro,Bokaro,Jharkhand
+IND_0153,Deoghar,Deoghar,Jharkhand
+IND_0154,Gumla,Gumla,Jharkhand
+IND_0155,Ramgarh,Ramgarh,Jharkhand
+IND_0156,Garhwa,Garhwa,Jharkhand
+IND_0157,Ranchi,Ranchi,Jharkhand
+IND_0158,Pakur,Pakur,Jharkhand
+IND_0159,Arwal,Arwal,Bihar
+IND_0160,Bhagalpur,Bhagalpur,Bihar
+IND_0161,Purnia,Purnia,Bihar
+IND_0162,Madhepura,Madhepura,Bihar
+IND_0163,Kishanganj,Kishanganj,Bihar
+IND_0164,Gaya,Gaya,Bihar
+IND_0165,Banka,Banka,Bihar
+IND_0166,Aurangabad,Aurangabad,Maharashtra
+IND_0167,Nawada,Nawada,Bihar
+IND_0168,Araria,Araria,Bihar
+IND_0169,Pashchim Champaran,Pashchim Champaran,Bihar
+IND_0170,Muzaffarpur,Muzaffarpur,Bihar
+IND_0171,Saran,Saran,Bihar
+IND_0172,Sheikhpura,Sheikhpura,Bihar
+IND_0173,Jehanabad,Jehanabad,Bihar
+IND_0174,Saharsa,Saharsa,Bihar
+IND_0175,Gopalganj,Gopalganj,Bihar
+IND_0176,Vaishali,Vaishali,Bihar
+IND_0177,Siwan,Siwan,Bihar
+IND_0178,Sheohar,Sheohar,Bihar
+IND_0179,Buxar,Buxar,Bihar
+IND_0180,Madhubani,Madhubani,Bihar
+IND_0181,Supaul,Supaul,Bihar
+IND_0182,Patna,Patna,Bihar
+IND_0183,Bhojpur,Bhojpur,Bihar
+IND_0184,Darbhanga,Darbhanga,Bihar
+IND_0185,Samastipur,Samastipur,Bihar
+IND_0186,Kaimur (Bhabua),Kaimur (Bhabua),Bihar
+IND_0187,Rohtas,Rohtas,Bihar
+IND_0188,Khagaria,Khagaria,Bihar
+IND_0189,Munger,Munger,Bihar
+IND_0190,Sitamarhi,Sitamarhi,Bihar
+IND_0191,Purba Champaran,Purba Champaran,Bihar
+IND_0192,Lakhisarai,Lakhisarai,Bihar
+IND_0193,Jamui,Jamui,Bihar
+IND_0194,Begusarai,Begusarai,Bihar
+IND_0195,Nalanda,Nalanda,Bihar
+IND_0196,Katihar,Katihar,Bihar
+IND_0197,Gurgaon,Gurgaon,Haryana
+IND_0198,Yamunanagar,Yamunanagar,Haryana
+IND_0199,Palwal,Palwal,Haryana
+IND_0200,Panchkula,Panchkula,Haryana
+IND_0201,Mewat,Mewat,Haryana
+IND_0202,Jhajjar,Jhajjar,Haryana
+IND_0203,Bhiwani,Bhiwani,Haryana
+IND_0204,Kaithal,Kaithal,Haryana
+IND_0205,Sonipat,Sonipat,Haryana
+IND_0206,Karnal,Karnal,Haryana
+IND_0207,Kurukshetra,Kurukshetra,Haryana
+IND_0208,Jind,Jind,Haryana
+IND_0209,Panipat,Panipat,Haryana
+IND_0210,Mahendragarh,Mahendragarh,Haryana
+IND_0211,Fatehabad,Fatehabad,Haryana
+IND_0212,Faridabad,Faridabad,Haryana
+IND_0213,Sirsa,Sirsa,Haryana
+IND_0214,Hisar,Hisar,Haryana
+IND_0215,Rewari,Rewari,Haryana
+IND_0216,Rohtak,Rohtak,Haryana
+IND_0217,Ambala,Ambala,Haryana
+IND_0218,Chandigarh,Chandigarh,Chandigarh
+IND_0219,North Goa,North Goa,Goa
+IND_0220,South Goa,South Goa,Goa
+IND_0221,North  & Middle Andaman,North  & Middle Andaman,Andaman & Nicobar
+IND_0222,South Andaman,South Andaman,Andaman & Nicobar
+IND_0223,Nicobars,Nicobars,Andaman & Nicobar
+IND_0224,Lohit,Lohit,Arunachal Pradesh
+IND_0225,West Siang,West Siang,Arunachal Pradesh
+IND_0226,Upper Subansiri,Upper Subansiri,Arunachal Pradesh
+IND_0227,Changlang,Changlang,Arunachal Pradesh
+IND_0228,Longding,Longding,Arunachal Pradesh
+IND_0229,Lower Subansiri,Lower Subansiri,Arunachal Pradesh
+IND_0230,East Kameng,East Kameng,ARUNACHAL PRADESH
+IND_0231,Upper Siang,Upper Siang,Arunachal Pradesh
+IND_0232,Anjaw,Anjaw,Arunachal Pradesh
+IND_0233,Siang,Siang,Arunachal Pradesh
+IND_0234,Dibang Valley,Dibang Valley,Arunachal Pradesh
+IND_0235,Kurung Kumey,Kurung Kumey,Arunachal Pradesh
+IND_0236,West Kameng,West Kameng,Assam
+IND_0237,Lower Dibang Valley,Lower Dibang Valley,Arunachal Pradesh
+IND_0238,Tawang,Tawang,Assam
+IND_0239,Papum Pare,Papum Pare,ARUNACHAL PRADESH
+IND_0240,Goalpara,Goalpara,Assam
+IND_0241,Nalbari,Nalbari,Assam
+IND_0242,Dhubri,Dhubri,Assam
+IND_0243,Sivasagar,Sivasagar,Assam
+IND_0244,Karimganj,Karimganj,Assam
+IND_0245,Tinsukia,Tinsukia,Assam
+IND_0246,Hailakandi,Hailakandi,Assam
+IND_0247,Chirang,Chirang,Assam
+IND_0248,Dhemaji,Dhemaji,Assam
+IND_0249,Morigaon,Morigaon,Assam
+IND_0250,Karbi Anglong East,Karbi Anglong East,Assam
+IND_0251,Lakhimpur,Lakhimpur,Assam
+IND_0252,Bongaigaon,Bongaigaon,Assam
+IND_0253,Baksa,Baksa,Assam
+IND_0254,Nagaon,Nagaon,Assam
+IND_0255,Cachar,Cachar,Assam
+IND_0256,Darrang,Darrang,Assam
+IND_0257,Kamrup,Kamrup,Assam
+IND_0258,Dibrugarh,Dibrugarh,Assam
+IND_0259,Barpeta,Barpeta,Assam
+IND_0260,Sonitpur,Sonitpur,Assam
+IND_0261,Udalguri,Udalguri,Assam
+IND_0262,Golaghat,Golaghat,Assam
+IND_0263,Kamrup Metropolitan,Kamrup Metropolitan,Assam
+IND_0264,Dima Hasao,Dima Hasao,Assam
+IND_0265,Kokrajhar,Kokrajhar,Assam
+IND_0266,Jorhat,Jorhat,Assam
+IND_0267,Yanam,Yanam,Andhra Pradesh
+IND_0268,Karaikal,Karaikal,Puducherry
+IND_0269,Puducherry,Puducherry,Puducherry
+IND_0270,Mahe,Mahe,Puducherry
+IND_0271,Lunglei,Lunglei,Mizoram
+IND_0272,Kolasib,Kolasib,Mizoram
+IND_0273,Lawngtlai,Lawngtlai,Mizoram
+IND_0274,Saiha,Saiha,Mizoram
+IND_0275,Champhai,Champhai,Mizoram
+IND_0276,Serchhip,Serchhip,Mizoram
+IND_0277,Aizawl,Aizawl,Mizoram
+IND_0278,Mamit,Mamit,Mizoram
+IND_0279,Chandel,Chandel,Manipur
+IND_0280,Tamenglong,Tamenglong,Manipur
+IND_0281,Ukhrul,Ukhrul,Manipur
+IND_0282,Bishnupur,Bishnupur,Manipur
+IND_0283,Churachandpur,Churachandpur,Manipur
+IND_0284,Thoubal,Thoubal,Manipur
+IND_0285,Imphal East,Imphal East,Manipur
+IND_0286,Kangpokpi,Kangpokpi,Manipur
+IND_0287,Imphal West,Imphal West,Manipur
+IND_0288,Mon,Mon,Nagaland
+IND_0289,Tuensang,Tuensang,Nagaland
+IND_0290,Mokokchung,Mokokchung,Nagaland
+IND_0291,Longleng,Longleng,Nagaland
+IND_0292,Phek,Phek,Nagaland
+IND_0293,Kohima,Kohima,Nagaland
+IND_0294,Wokha,Wokha,Nagaland
+IND_0295,Zunheboto,Zunheboto,Nagaland
+IND_0296,Kiphire,Kiphire,Nagaland
+IND_0297,Dimapur,Dimapur,Nagaland
+IND_0298,Peren,Peren,Manipur
+IND_0299,Khowai,Khowai,Tripura
+IND_0300,Sipahijula,Sipahijula,Tripura
+IND_0301,West Tripura,West Tripura,Tripura
+IND_0302,Dhalai,Dhalai,Tripura
+IND_0303,Unokoti,Unokoti,Tripura
+IND_0304,North Tripura,North Tripura,Tripura
+IND_0305,Gomati,Gomati,Tripura
+IND_0306,South Tripura,South Tripura,Tripura
+IND_0307,South Garo Hills,South Garo Hills,Meghalaya
+IND_0308,Ribhoi,Ribhoi,Meghalaya
+IND_0309,East Khasi Hills,East Khasi Hills,Meghalaya
+IND_0310,West Khasi Hills,West Khasi Hills,Meghalaya
+IND_0311,South West Khasi Hills,South West Khasi Hills,Meghalaya
+IND_0312,West Garo Hills,West Garo Hills,Meghalaya
+IND_0313,South West Garo Hills,South West Garo Hills,Meghalaya
+IND_0314,East Jaintia Hills,East Jaintia Hills,Meghalaya
+IND_0315,West Jaintia Hills,West Jaintia Hills,Meghalaya
+IND_0316,East Garo Hills,East Garo Hills,Meghalaya
+IND_0317,North Garo Hills,North Garo Hills,Meghalaya
+IND_0318,Bemetra,Bemetra,Chhattisgarh
+IND_0319,Bastar,Bastar,Chhattisgarh
+IND_0320,Mungeli,Mungeli,Chhattisgarh
+IND_0321,Bilaspur,Bilaspur,Chhattisgarh
+IND_0322,Gariaband,Gariaband,Chhattisgarh
+IND_0323,Kabeerdham,Kabeerdham,Chhattisgarh
+IND_0324,Sukma,Sukma,Chhattisgarh
+IND_0325,Uttar Bastar Kanker,Uttar Bastar Kanker,Chhattisgarh
+IND_0326,Dakshin Bastar Dantewada,Dakshin Bastar Dantewada,Chhattisgarh
+IND_0327,Surguja,Surguja,Chhattisgarh
+IND_0328,Balrampur,Balrampur,Uttar Pradesh
+IND_0329,Kondagaon,Kondagaon,Chhattisgarh
+IND_0330,Narayanpur,Narayanpur,Chhattisgarh
+IND_0331,Durg,Durg,Chhattisgarh
+IND_0332,Surajpur,Surajpur,Chhattisgarh
+IND_0333,Bijapur,Bijapur,Karnataka
+IND_0334,Raipur,Raipur,Chhattisgarh
+IND_0335,Baloda Bazar,Baloda Bazar,Chhattisgarh
+IND_0336,Balod,Balod,Chhattisgarh
+IND_0337,Koriya,Koriya,Chhattisgarh
+IND_0338,Dhamtari,Dhamtari,Chhattisgarh
+IND_0339,Korba,Korba,Chhattisgarh
+IND_0340,Raigarh,Raigarh,Maharashtra
+IND_0341,Jashpur,Jashpur,Chhattisgarh
+IND_0342,Mahasamund,Mahasamund,Chhattisgarh
+IND_0343,Janjgir-Champa,Janjgir-Champa,Chhattisgarh
+IND_0344,Rajnandgaon,Rajnandgaon,Chhattisgarh
+IND_0345,Nainital,Nainital,Uttrakhand
+IND_0346,Dehradun,Dehradun,Uttrakhand
+IND_0347,Almora,Almora,Uttrakhand
+IND_0348,Champawat,Champawat,Uttar Pradesh
+IND_0349,Uttarkashi,Uttarkashi,Uttrakhand
+IND_0350,Garhwal,Garhwal,Uttrakhand
+IND_0351,Hardwar,Hardwar,Uttrakhand
+IND_0352,Rudraprayag,Rudraprayag,Uttrakhand
+IND_0353,Tehri Garhwal,Tehri Garhwal,Uttrakhand
+IND_0354,Bageshwar,Bageshwar,Uttrakhand
+IND_0355,Pithoragarh,Pithoragarh,Uttrakhand
+IND_0356,Chamoli,Chamoli,Uttrakhand
+IND_0357,Udham Singh Nagar,Udham Singh Nagar,Uttrakhand
+IND_0358,Kannur,Kannur,Kerala
+IND_0359,Pathanamthitta,Pathanamthitta,Kerala
+IND_0360,Alappuzha,Alappuzha,Kerala
+IND_0361,Ernakulam,Ernakulam,Kerala
+IND_0362,Kollam,Kollam,Kerala
+IND_0363,Kasaragod,Kasaragod,Kerala
+IND_0364,Idukki,Idukki,Kerala
+IND_0365,Kozhikode,Kozhikode,Kerala
+IND_0366,Kottayam,Kottayam,Kerala
+IND_0367,Thrissur,Thrissur,Kerala
+IND_0368,Palakkad,Palakkad,Kerala
+IND_0369,Thiruvananthapuram,Thiruvananthapuram,Kerala
+IND_0370,Malappuram,Malappuram,Kerala
+IND_0371,Wayanad,Wayanad,Kerala
+IND_0372,Lakshadweep,Lakshadweep,Lakshadweep
+IND_0373,North District,North District,Sikkim
+IND_0374,South District,South District,Sikkim
+IND_0375,West District,West District,Sikkim
+IND_0376,East District,East District,Sikkim
+IND_0377,Nadia,Nadia,West Bengal
+IND_0378,Dakshin Dinajpur,Dakshin Dinajpur,West Bengal
+IND_0379,Murshidabad,Murshidabad,West Bengal
+IND_0380,Kolkata,Kolkata,West Bengal
+IND_0381,Maldah,Maldah,West Bengal
+IND_0382,South Twenty Four Parganas,South Twenty Four Parganas,West Bengal
+IND_0383,Darjiling,Darjiling,West Bengal
+IND_0384,Jalpaiguri,Jalpaiguri,West Bengal
+IND_0385,Uttar Dinajpur,Uttar Dinajpur,West Bengal
+IND_0386,Purba Medinipur,Purba Medinipur,West Bengal
+IND_0387,Haora,Haora,West Bengal
+IND_0388,North Twenty Four Parganas,North Twenty Four Parganas,West Bengal
+IND_0389,Birbhum,Birbhum,West Bengal
+IND_0390,Barddhaman,Barddhaman,West Bengal
+IND_0391,Bankura,Bankura,West Bengal
+IND_0392,Puruliya,Puruliya,West Bengal
+IND_0393,Koch Bihar,Koch Bihar,West Bengal
+IND_0394,Paschim Medinipur,Paschim Medinipur,West Bengal
+IND_0395,Hugli,Hugli,West Bengal
+IND_0396,Pathankot,Pathankot,Punjab
+IND_0397,Gurdaspur,Gurdaspur,Punjab
+IND_0398,Patiala,Patiala,Punjab
+IND_0399,Tarn Taran,Tarn Taran,Punjab
+IND_0400,Kapurthala,Kapurthala,Punjab
+IND_0401,Fatehgarh Sahib,Fatehgarh Sahib,Punjab
+IND_0402,Sangrur,Sangrur,Punjab
+IND_0403,Mansa,Mansa,Punjab
+IND_0404,Amritsar,Amritsar,Punjab
+IND_0405,Faridkot,Faridkot,Punjab
+IND_0406,Ludhiana,Ludhiana,Punjab
+IND_0407,Bathinda,Bathinda,Punjab
+IND_0408,Jalandhar,Jalandhar,Punjab
+IND_0409,Muktsar,Muktsar,Punjab
+IND_0410,Moga,Moga,Punjab
+IND_0411,Hoshiarpur,Hoshiarpur,Punjab
+IND_0412,Rupnagar,Rupnagar,Punjab
+IND_0413,Firozpur,Firozpur,Punjab
+IND_0414,Fazilka,Fazilka,Punjab
+IND_0415,Barnala,Barnala,Punjab
+IND_0416,Sahibzada Ajit Singh Nagar,Sahibzada Ajit Singh Nagar,Punjab
+IND_0417,Shahid Bhagat Singh Nagar,Shahid Bhagat Singh Nagar,Punjab
+IND_0418,Mandya,Mandya,Karnataka
+IND_0419,Mysore,Mysore,Karnataka
+IND_0420,Chikkaballapura,Chikkaballapura,Karnataka
+IND_0421,Yadgir,Yadgir,Karnataka
+IND_0422,Chikmagalur,Chikmagalur,Karnataka
+IND_0423,Chitradurga,Chitradurga,Karnataka
+IND_0424,Haveri,Haveri,Karnataka
+IND_0425,Dakshina Kannada,Dakshina Kannada,Karnataka
+IND_0426,Raichur,Raichur,Karnataka
+IND_0427,Kolar,Kolar,Karnataka
+IND_0428,Bijapur,Bijapur,Karnataka
+IND_0429,Uttara Kannada,Uttara Kannada,Karnataka
+IND_0430,Davanagere,Davanagere,Karnataka
+IND_0431,Dharwad,Dharwad,Karnataka
+IND_0432,Bidar,Bidar,Karnataka
+IND_0433,Chamarajanagar,Chamarajanagar,Karnataka
+IND_0434,Gulbarga,Gulbarga,Karnataka
+IND_0435,Gadag,Gadag,Karnataka
+IND_0436,Udupi,Udupi,Karnataka
+IND_0437,Bagalkot,Bagalkot,Karnataka
+IND_0438,Hassan,Hassan,Karnataka
+IND_0439,Shimoga,Shimoga,Karnataka
+IND_0440,Bellary,Bellary,Karnataka
+IND_0441,Kodagu,Kodagu,Karnataka
+IND_0442,Bangalore Rural,Bangalore Rural,Karnataka
+IND_0443,Tumkur,Tumkur,Karnataka
+IND_0444,Belgaum,Belgaum,Karnataka
+IND_0445,Koppal,Koppal,Karnataka
+IND_0446,Bangalore,Bangalore,Karnataka
+IND_0447,Ramanagara,Ramanagara,Karnataka
+IND_0448,Washim,Washim,Maharashtra
+IND_0449,Ahmadnagar,Ahmadnagar,Maharashtra
+IND_0450,Latur,Latur,Maharashtra
+IND_0451,Solapur,Solapur,Maharashtra
+IND_0452,Nashik,Nashik,Maharashtra
+IND_0453,Osmanabad,Osmanabad,Maharashtra
+IND_0454,Sindhudurg,Sindhudurg,Maharashtra
+IND_0455,Kolhapur,Kolhapur,Maharashtra
+IND_0456,Chandrapur,Chandrapur,Maharashtra
+IND_0457,Akola,Akola,Maharashtra
+IND_0458,Parbhani,Parbhani,Maharashtra
+IND_0459,Yavatmal,Yavatmal,Maharashtra
+IND_0460,Nanded,Nanded,Maharashtra
+IND_0461,Dhule,Dhule,Maharashtra
+IND_0462,Satara,Satara,Maharashtra
+IND_0463,Sangli,Sangli,Maharashtra
+IND_0464,Hingoli,Hingoli,Maharashtra
+IND_0465,Pune,Pune,Maharashtra
+IND_0466,Gondiya,Gondiya,Maharashtra
+IND_0467,Amravati,Amravati,Maharashtra
+IND_0468,Nandurbar,Nandurbar,Maharashtra
+IND_0469,Ratnagiri,Ratnagiri,Maharashtra
+IND_0470,Wardha,Wardha,Maharashtra
+IND_0471,Aurangabad,Aurangabad,Maharashtra
+IND_0472,Buldana,Buldana,Maharashtra
+IND_0473,Gadchiroli,Gadchiroli,Maharashtra
+IND_0474,Jalgaon,Jalgaon,Maharashtra
+IND_0475,Raigarh,Raigarh,Maharashtra
+IND_0476,Bhandara,Bhandara,Maharashtra
+IND_0477,Bid,Bid,Maharashtra
+IND_0478,Jalna,Jalna,Maharashtra
+IND_0479,Thane,Thane,Maharashtra
+IND_0480,Palghar,Palghar,Maharashtra
+IND_0481,Mumbai,Mumbai,Maharashtra
+IND_0482,Mumbai Suburban,Mumbai Suburban,Maharashtra
+IND_0483,Nagpur,Nagpur,Maharashtra
+IND_0484,Subarnapur,Subarnapur,Odisha
+IND_0485,Puri,Puri,Odisha
+IND_0486,Anugul,Anugul,Odisha
+IND_0487,Debagarh,Debagarh,Odisha
+IND_0488,Koraput,Koraput,Odisha
+IND_0489,Nabarangapur,Nabarangapur,Odisha
+IND_0490,Bargarh,Bargarh,Odisha
+IND_0491,Jagatsinghapur,Jagatsinghapur,Odisha
+IND_0492,Kandhamal,Kandhamal,Odisha
+IND_0493,Khordha,Khordha,Odisha
+IND_0494,Mayurbhanj,Mayurbhanj,Odisha
+IND_0495,Malkangiri,Malkangiri,Odisha
+IND_0496,Baleshwar,Baleshwar,Odisha
+IND_0497,Sambalpur,Sambalpur,Odisha
+IND_0498,Gajapati,Gajapati,Odisha
+IND_0499,Dhenkanal,Dhenkanal,Odisha
+IND_0500,Nayagarh,Nayagarh,Odisha
+IND_0501,Cuttack,Cuttack,Odisha
+IND_0502,Jajapur,Jajapur,Odisha
+IND_0503,Kalahandi,Kalahandi,Odisha
+IND_0504,Baudh,Baudh,Odisha
+IND_0505,Kendrapara,Kendrapara,Odisha
+IND_0506,Kendujhar,Kendujhar,Odisha
+IND_0507,Ganjam,Ganjam,Odisha
+IND_0508,Sundargarh,Sundargarh,Odisha
+IND_0509,Bhadrak,Bhadrak,Odisha
+IND_0510,Nuapada,Nuapada,Odisha
+IND_0511,Jharsuguda,Jharsuguda,Odisha
+IND_0512,Rayagada,Rayagada,Odisha
+IND_0513,Balangir,Balangir,Odisha
+IND_0514,Jhunjhunun,Jhunjhunun,Rajasthan
+IND_0515,Jaisalmer,Jaisalmer,Rajasthan
+IND_0516,Sikar,Sikar,Rajasthan
+IND_0517,Hanumangarh,Hanumangarh,Rajasthan
+IND_0518,Nagaur,Nagaur,Rajasthan
+IND_0519,Barmer,Barmer,Rajasthan
+IND_0520,Ganganagar,Ganganagar,Rajasthan
+IND_0521,Jodhpur,Jodhpur,Rajasthan
+IND_0522,Churu,Churu,Rajasthan
+IND_0523,Bikaner,Bikaner,Rajasthan
+IND_0524,Pratapgarh,Pratapgarh,Uttar Pradesh
+IND_0525,Bhilwara,Bhilwara,Rajasthan
+IND_0526,Tonk,Tonk,Rajasthan
+IND_0527,Bundi,Bundi,Rajasthan
+IND_0528,Jaipur,Jaipur,Rajasthan
+IND_0529,Kota,Kota,Rajasthan
+IND_0530,Pali,Pali,Rajasthan
+IND_0531,Rajsamand,Rajsamand,Rajasthan
+IND_0532,Ajmer,Ajmer,Rajasthan
+IND_0533,Bharatpur,Bharatpur,Rajasthan
+IND_0534,Dungarpur,Dungarpur,Rajasthan
+IND_0535,Chittaurgarh,Chittaurgarh,Rajasthan
+IND_0536,Udaipur,Udaipur,Rajasthan
+IND_0537,Jalor,Jalor,Rajasthan
+IND_0538,Dausa,Dausa,Rajasthan
+IND_0539,Sirohi,Sirohi,Rajasthan
+IND_0540,Ariyalur,Ariyalur,Tamil Nadu
+IND_0541,Sivaganga,Sivaganga,Tamil Nadu
+IND_0542,Thanjavur,Thanjavur,Tamil Nadu
+IND_0543,Tiruvannamalai,Tiruvannamalai,Tamil Nadu
+IND_0544,Ramanathapuram,Ramanathapuram,Tamil Nadu
+IND_0545,Tirunelveli,Tirunelveli,Tamil Nadu
+IND_0546,Virudhunagar,Virudhunagar,Tamil Nadu
+IND_0547,Thiruvarur,Thiruvarur,Tamil Nadu
+IND_0548,Thiruvallur,Thiruvallur,Tamil Nadu
+IND_0549,Tiruchirappalli,Tiruchirappalli,Tamil Nadu
+IND_0550,Tiruppur,Tiruppur,Tamil Nadu
+IND_0551,Theni,Theni,Tamil Nadu
+IND_0552,Salem,Salem,Tamil Nadu
+IND_0553,Madurai,Madurai,Tamil Nadu
+IND_0554,Perambalur,Perambalur,Tamil Nadu
+IND_0555,Dindigul,Dindigul,Tamil Nadu
+IND_0556,Karur,Karur,Tamil Nadu
+IND_0557,Dharmapuri,Dharmapuri,Tamil Nadu
+IND_0558,Namakkal,Namakkal,Tamil Nadu
+IND_0559,Moradabad,Moradabad,Uttar Pradesh
+IND_0560,Sambhal,Sambhal,Uttar Pradesh
+IND_0561,Budaun,Budaun,Uttar Pradesh
+IND_0562,Kanshiram Nagar,Kanshiram Nagar,Uttar Pradesh
+IND_0563,Bahraich,Bahraich,Uttar Pradesh
+IND_0564,Hapur,Hapur,Uttar Pradesh
+IND_0565,Sitapur,Sitapur,Uttar Pradesh
+IND_0566,Samli,Samli,Uttar Pradesh
+IND_0567,Shrawasti,Shrawasti,Uttar Pradesh
+IND_0568,Meerut,Meerut,Uttar Pradesh
+IND_0569,Aligarh,Aligarh,Uttar Pradesh
+IND_0570,Bulandshahr,Bulandshahr,Uttar Pradesh
+IND_0571,Bijnor,Bijnor,Uttar Pradesh
+IND_0572,Baghpat,Baghpat,Uttar Pradesh
+IND_0573,Kheri,Kheri,Uttar Pradesh
+IND_0574,Rampur,Rampur,Uttar Pradesh
+IND_0575,Bareilly,Bareilly,Uttar Pradesh
+IND_0576,Mathura,Mathura,Uttar Pradesh
+IND_0577,Etah,Etah,Uttar Pradesh
+IND_0578,Hardoi,Hardoi,Uttar Pradesh
+IND_0579,Balrampur,Balrampur,Uttar Pradesh
+IND_0580,Mahamaya Nagar,Mahamaya Nagar,Uttar Pradesh
+IND_0581,Shahjahanpur,Shahjahanpur,Uttar Pradesh
+IND_0582,Farrukhabad,Farrukhabad,Uttar Pradesh
+IND_0583,Kannauj,Kannauj,Uttar Pradesh
+IND_0584,Pilibhit,Pilibhit,Uttar Pradesh
+IND_0585,Mainpuri,Mainpuri,Uttar Pradesh
+IND_0586,Jyotiba Phule Nagar,Jyotiba Phule Nagar,Uttar Pradesh
+IND_0587,Firozabad,Firozabad,Uttar Pradesh
+IND_0588,Sultanpur,Sultanpur,Uttar Pradesh
+IND_0589,Chitrakoot,Chitrakoot,Uttar Pradesh
+IND_0590,Basti,Basti,Uttar Pradesh
+IND_0591,Gorakhpur,Gorakhpur,Uttar Pradesh
+IND_0592,Lucknow,Lucknow,Uttar Pradesh
+IND_0593,Azamgarh,Azamgarh,Uttar Pradesh
+IND_0594,Faizabad,Faizabad,Uttar Pradesh
+IND_0595,Ambedkar Nagar,Ambedkar Nagar,Uttar Pradesh
+IND_0596,Ballia,Ballia,Uttar Pradesh
+IND_0597,Kanpur Nagar,Kanpur Nagar,Uttar Pradesh
+IND_0598,Sant Ravidas Nagar (Bhadohi),Sant Ravidas Nagar (Bhadohi),Uttar Pradesh
+IND_0599,Siddharthnagar,Siddharthnagar,Uttar Pradesh
+IND_0600,Auraiya,Auraiya,Uttar Pradesh
+IND_0601,Sant Kabir Nagar,Sant Kabir Nagar,Uttar Pradesh
+IND_0602,Kaushambi,Kaushambi,Uttar Pradesh
+IND_0603,Jalaun,Jalaun,Uttar Pradesh
+IND_0604,Varanasi,Varanasi,Uttar Pradesh
+IND_0605,Pratapgarh,Pratapgarh,Uttar Pradesh
+IND_0606,Hamirpur,Hamirpur,Uttar Pradesh
+IND_0607,Gonda,Gonda,Uttar Pradesh
+IND_0608,Kanpur Dehat,Kanpur Dehat,Uttar Pradesh
+IND_0609,Jaunpur,Jaunpur,Uttar Pradesh
+IND_0610,Bara Banki,Bara Banki,Uttar Pradesh
+IND_0611,Mahoba,Mahoba,Uttar Pradesh
+IND_0612,Mahrajganj,Mahrajganj,Uttar Pradesh
+IND_0613,Mirzapur,Mirzapur,Uttar Pradesh
+IND_0614,Kushinagar,Kushinagar,Uttar Pradesh
+IND_0615,Deoria,Deoria,Uttar Pradesh
+IND_0616,Unnao,Unnao,Uttar Pradesh
+IND_0617,Fatehpur,Fatehpur,Uttar Pradesh
+IND_0618,Mau,Mau,Uttar Pradesh
+IND_0619,Rae Bareli,Rae Bareli,Uttar Pradesh
+IND_0620,Amethi,Amethi,Uttar Pradesh
+IND_0621,Ghaziabad,Ghaziabad,Uttar Pradesh
+IND_0622,Muzaffarnagar,Muzaffarnagar,Uttar Pradesh
+IND_0623,Gautam Buddha Nagar,Gautam Buddha Nagar,Uttar Pradesh
+IND_0624,Saharanpur,Saharanpur,Uttar Pradesh
+IND_0625,Etawah,Etawah,Uttar Pradesh
+IND_0626,Agra,Agra,Uttar Pradesh
+IND_0627,Cuddalore,Cuddalore,Tamil Nadu
+IND_0628,Pudukkottai,Pudukkottai,Tamil Nadu
+IND_0629,Vellore,Vellore,Tamil Nadu
+IND_0630,Chennai,Chennai,Tamil Nadu
+IND_0631,Nagapattinam,Nagapattinam,Tamil Nadu
+IND_0632,Viluppuram,Viluppuram,Tamil Nadu
+IND_0633,Kancheepuram,Kancheepuram,Tamil Nadu
+IND_0634,Kanniyakumari,Kanniyakumari,Tamil Nadu
+IND_0635,Thoothukkudi,Thoothukkudi,Tamil Nadu
+IND_0636,Allahabad,Allahabad,Uttar Pradesh
+IND_0637,Chandauli,Chandauli,Uttar Pradesh
+IND_0638,Jhansi,Jhansi,Uttar Pradesh
+IND_0639,Banda,Banda,Uttar Pradesh
+IND_0640,Sonbhadra,Sonbhadra,Uttar Pradesh
+IND_0641,Lalitpur,Lalitpur,Uttar Pradesh
+IND_0642,Ghazipur,Ghazipur,Uttar Pradesh
+IND_0643,Krishnagiri,Krishnagiri,Tamil Nadu
+IND_0644,Erode,Erode,Tamil Nadu
+IND_0645,Coimbatore,Coimbatore,Tamil Nadu
+IND_0646,The Nilgiris,The Nilgiris,Tamil Nadu
+IND_0647,Jhalawar,Jhalawar,Rajasthan
+IND_0648,Alwar,Alwar,Rajasthan
+IND_0649,Baran,Baran,Rajasthan
+IND_0650,Dhaulpur,Dhaulpur,Rajasthan
+IND_0651,Sawai Madhopur,Sawai Madhopur,Rajasthan
+IND_0652,Banswara,Banswara,Rajasthan
+IND_0653,Karauli,Karauli,Rajasthan
+IND_0654,Jangaon,Jangaon,Telangana
+IND_0655,Bhadradri,Bhadradri,Telangana
+IND_0656,Hydrabad,Hydrabad,Telangana
+IND_0657,Mancherial,Mancherial,Telangana
+IND_0658,Karimnagar,Karimnagar,Telangana
+IND_0659,Nizamabad,Nizamabad,Telangana
+IND_0660,Medak,Medak,Telangana
+IND_0661,Rangareddy,Rangareddy,Telangana
+IND_0662,Nalgonda,Nalgonda,Telangana
+IND_0663,Nagarkurnool,Nagarkurnool,Telangana
+IND_0664,Adilabad,Adilabad,Telangana
+IND_0665,Komaram Bheem,Komaram Bheem,Telangana
+IND_0666,Nirmal,Nirmal,Telangana
+IND_0667,Kamareddy,Kamareddy,Telangana
+IND_0668,Jagtial,Jagtial,Telangana
+IND_0669,Jayashankar,Jayashankar,Telangana
+IND_0670,Peddapalli,Peddapalli,Telangana
+IND_0671,Rajanna Sircilla,Rajanna Sircilla,Telangana
+IND_0672,Sangareddy,Sangareddy,Telangana
+IND_0673,Siddipet,Siddipet,Telangana
+IND_0674,Khammam,Khammam,Telangana
+IND_0675,Mahabubabad,Mahabubabad,Telangana
+IND_0676,Warangal (R),Warangal (R),Telangana
+IND_0677,Warangal (U),Warangal (U),Telangana
+IND_0678,Suryapet,Suryapet,Telangana
+IND_0679,Yadadri Bhongiri,Yadadri Bhongiri,Telangana
+IND_0680,Medchal,Medchal,Telangana
+IND_0681,Vikarabad,Vikarabad,Telangana
+IND_0682,Jogulamba,Jogulamba,Telangana
+IND_0683,Wanaparthy,Wanaparthy,Telangana
+IND_0684,Mahabubnagar,Mahabubnagar,Telangana
+IND_0685,Tirap,Tirap,Arunachal Pradesh
+IND_0686,Namsai,Namsai,Arunachal Pradesh
+IND_0687,East Siang,East Siang,Arunachal Pradesh
+IND_0688,Kra Daadi,Kra Daadi,Arunachal Pradesh
+IND_0689,Charaideo,Charaideo,Assam
+IND_0690,Majuli,Majuli,Assam
+IND_0691,Biswanath,Biswanath,Assam
+IND_0692,Hojai,Hojai,Assam
+IND_0693,Karbi Anglong West,Karbi Anglong West,Assam
+IND_0694,South Salmara-Mankachar,South Salmara-Mankachar,Meghalaya
+IND_0695,Agar,Agar,Madhya Pradesh
+IND_0696,Pherzawl,Pherzawl,Manipur
+IND_0697,Noney,Noney,Manipur
+IND_0698,Tengnoupal,Tengnoupal,Manipur
+IND_0699,Kamjong,Kamjong,Manipur
+IND_0700,Senapati,Senapati,Nagaland
+IND_0701,Kakching,Kakching,Manipur
+IND_0702,Jiribam,Jiribam,Manipur
+IND_0703,North West,North West,Delhi
+IND_0704,New Delhi,New Delhi,Delhi
+IND_0705,East,East,Delhi
+IND_0706,South West,South West,Delhi
+IND_0707,West,West,Delhi
+IND_0708,South,South,Delhi
+IND_0709,North ,North ,Delhi
+IND_0710,North East,North East,Delhi
+IND_0711,South East,South East,Delhi
+IND_0712,Central,Central,Delhi
+IND_0713,Shahdara,Shahdara,Delhi
+IND_0714,Alipurduar,Alipurduar,West Bengal
+IND_0715,Jhargram,Jhargram,West Bengal
+IND_0716,Paschim Barddhaman,Paschim Barddhaman,West Bengal
+IND_0717,Kalimpong,Kalimpong,West Bengal
+IND_0718,Narayanpet,Narayanpet,Telangana
+IND_0719,Mulugu,Mulugu,Telangana
+IND_0720,Niwari,Niwari,Madhya Pradesh
+IND_0721,Pakke Kessang,Pakke Kessang,Assam
+IND_0722,Kamle,Kamle,Arunachal Pradesh
+IND_0723,Shi Yomi,Shi Yomi,Arunachal Pradesh
+IND_0724,Leparada,Leparada,Arunachal Pradesh
+IND_0725,Lower Siang,Lower Siang,Assam
+IND_0726,Hnahthial,Hnahthial,Mizoram
+IND_0727,Saitual,Saitual,Mizoram
+IND_0728,Khawzawl,Khawzawl,Mizoram
+IND_0729,Tirupathur,Tirupathur,Tamil Nadu
+IND_0730,Ranipet,Ranipet,Tamil Nadu
+IND_0731,Chengalputtu,Chengalputtu,Tamil Nadu
+IND_0732,Kallakurichi,Kallakurichi,Tamil Nadu
+IND_0733,Mayiladuthurai,Mayiladuthurai,Tamil Nadu
+IND_0734,Tenkasi,Tenkasi,Tamil Nadu
+IND_0735,Gaurella Pendra Marwahi,Gaurella Pendra Marwahi,Chhattisgarh
