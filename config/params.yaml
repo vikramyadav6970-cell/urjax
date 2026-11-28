@@ -1,0 +1,76 @@
+# URJA-X Master Parameters Configuration
+# Every tunable number in the analytical engine is specified here.
+# Mirrored in docs/ASSUMPTIONS.md with citations, units, and status.
+
+crs:
+  storage: "EPSG:4326"
+  computation: "EPSG:7755"
+
+demand:
+  e_daily_kwh:
+    "2W": 1.2
+    "3W": 6.0
+    "4W": 7.0
+    "bus": 200.0
+    "other": 10.0
+  public_share:
+    "2W": 0.15
+    "3W": 0.15
+    "4W": 0.35
+    "bus": 0.05
+    "other": 0.20
+
+supply:
+  design_utilisation: 0.15
+  min_demand_floor_kwh: 50.0
+  default_imputed_kw:
+    "AC_slow": 3.3
+    "AC_fast": 7.4
+    "DC_fast": 60.0
+    "DC_ultra": 150.0
+
+bands:
+  ar_critical: 0.25
+  ar_deficient: 0.75
+  ar_adequate: 2.00
+  ar_surplus: 2.00
+
+spatial:
+  r_urban_km: 3.0
+  r_rural_km: 25.0
+  urban_density_threshold: 400.0
+
+corridors:
+  segment_length_km: 5.0
+  gap_threshold_standard_km: 25.0
+  gap_threshold_heavyduty_km: 100.0
+
+hardware:
+  kw_ref_dc: 60.0
+  kw_ref_ac: 7.4
+  dc_share: 0.60
+
+siting:
+  max_substation_dist_km: 15.0
+  min_inter_station_spacing_km: 2.0
+
+forecast:
+  saturation_kappa: 0.40
+  backtest_months: 12
+  target_years:
+    - 2026
+    - 2028
+    - 2030
+  scenarios:
+    low:
+      growth_multiplier: 0.8
+      util_multiplier: 0.85
+      public_share_multiplier: 0.9
+    base:
+      growth_multiplier: 1.0
+      util_multiplier: 1.0
+      public_share_multiplier: 1.0
+    high:
+      growth_multiplier: 1.25
+      util_multiplier: 1.2
+      public_share_multiplier: 1.15
